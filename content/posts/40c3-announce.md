@@ -24,17 +24,29 @@ If you’re still working on your designs, take a look at our [guide](/how-to-st
 
 ### I want my assembly to have a sticker box. What should I do?
 
-That’s great!
+~~That’s great!
 Please let us know as soon as possible, either [by email](mailto:exchange@stickeroperation.center) or via a [private message on chaos.social](https://chaos.social/@c3stoc). 
 We will get back to you as soon as we’ve decided where to put the boxes.
-If we receive more requests than we can handle, we will have to select which assemblies receive a box.
+If we receive more requests than we can handle, we will have to select which assemblies receive a box.~~
 
-We have  [guidelines for assemblies who want to run a sticker box](/40c3-c3stoc-stickerbox-guidelines.pdf) – please make sure you read them carefully!
-You will have to explicitly agree to the rules, as we had some issues in the past.
+~~We have  [guidelines for assemblies who want to run a sticker box](/40c3-c3stoc-stickerbox-guidelines.pdf) – please make sure you read them carefully!
+You will have to explicitly agree to the rules, as we had some issues in the past.~~
 
-**⚠️ Make sure to let us know before December 20th, 18:00 Hamburg time if you want to host a sticker exchange!**
+**Update** - We picked the assemblies for our sticker exchanges:
+- [Bits & Bäume](https://events.ccc.de/congress/2026/hub/de/assembly/bitsundbaeume_aboutfreedom/)
+- [BornHack](https://events.ccc.de/congress/2026/hub/de/assembly/bornhack/)
+- [Chaoszone](https://events.ccc.de/congress/2026/hub/de/assembly/chaoszone/)
+- [Computertruhe](https://events.ccc.de/congress/2026/hub/de/assembly/computertruhe/)
+- [fnordeingang](https://events.ccc.de/congress/2026/hub/de/assembly/fnordeingang/)
+- [Haecksen](https://events.ccc.de/congress/2026/hub/de/assembly/haecksen/)
+- [Kidspace](https://events.ccc.de/congress/2026/hub/de/assembly/c3kidspace/)
+- [MISChaufen](https://events.ccc.de/congress/2026/hub/de/assembly/mischaufen/)
+- [MOiN](https://events.ccc.de/congress/2026/hub/de/assembly/moin/)
+- [Øl Telecom](https://events.ccc.de/congress/2026/hub/de/assembly/ol-telecom/)
+- [/usr/space](https://events.ccc.de/congress/2026/hub/de/assembly/usrspace/)
 
-Of course, if we don’t select your box, it doesn’t mean that your assembly shouldn’t have a sticker exchange.
+
+Of course, if we didn’t select your box, it doesn’t mean that your assembly shouldn’t have a sticker exchange.
 The more, the better!
 It just means that we won’t be distributing stickers to it, as we can’t handle too many boxes.
 However, experience has shown that people will find it anyways and fill it by themselves, if it just exists!
