@@ -4,13 +4,6 @@
   <meta name='twitter:site' content='@{{- . -}}'>
 {{- end -}}
 
-{{- range $authorID := .Params.authors -}}
-  {{- $author := ( index $.Site.Data.authors $authorID ) -}}
-  {{- with $author.social.twitter -}}
-    <meta name='twitter:creator' content='@{{- . -}}'>
-  {{- end -}}
-{{- end -}}
-
 {{- with .Params.cover -}}
   {{- $type := ( printf "%T" . ) -}}
   {{- $isMap := ( not ( eq $type "string" ) ) -}}
