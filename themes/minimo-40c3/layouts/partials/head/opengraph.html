@@ -32,25 +32,6 @@
   {{- end -}}
 {{- end -}}
 
-{{- if not ( or .Params.images .Params.cover ) -}}
-  {{- range $authorID := .Params.authors -}}
-    {{- $author := ( index $.Site.Data.authors $authorID ) -}}
-    {{- with $author -}}
-      {{- if or .social.email ( and .email.username .email.host ) -}}
-      <meta property='og:image' content='https://www.gravatar.com/avatar/
-        {{- with .social.email -}}
-          {{- . | md5 -}}
-        {{- else -}}
-          {{- with .email -}}
-            {{- ( print .username "@" .host ) | md5 -}}
-          {{- end -}}
-        {{- end -}}
-        ?s=256'>
-      {{- end -}}
-    {{- end -}}
-  {{- end -}}
-{{- end -}}
-
 {{- with .Params.audios -}}
   {{- range first 5 . -}}
     <meta property='og:audio' content='{{ ( replaceRE "^\\./" $.RelPermalink . ) | absURL }}'>
@@ -64,13 +45,6 @@
 {{- end -}}
 
 {{- if .IsPage -}}
-  {{- range $authorID := .Params.authors -}}
-    {{- $author := ( index $.Site.Data.authors $authorID ) -}}
-    {{- with $author.social.facebook -}}
-      <meta property='article:author' content='https://facebook.com/{{ . }}'>
-    {{- end -}}
-  {{- end -}}
-
   {{- with .Site.Params.opengraph.facebook.pageid -}}
     <meta property='article:publisher' content='{{ . }}'>
   {{- end -}}
